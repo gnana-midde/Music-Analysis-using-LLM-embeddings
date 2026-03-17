@@ -29,7 +29,7 @@ CONFIG = {
     'OLLAMA_MODEL': "qwen3:8b",
 
     # Genius API
-    'GENIUS_ACCESS_TOKEN': "dDcA4XdZ9GQrObnsOSOCQrWvtIgOZY8yzAKNXSQ0YrNUPh_dwKxgeVNPWPsvsLrN",
+    'GENIUS_ACCESS_TOKEN': "<Your genius token here>",
     'GENIUS_API_BASE': "https://api.genius.com",
 
     'MAX_LYRICS_LENGTH': 3000,
