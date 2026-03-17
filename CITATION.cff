@@ -4,7 +4,7 @@ title: "Music Lyrics Thematic Analysis Across Eras"
 authors:
   - family-names: "Midde"
     given-names: "Gnana"
-repository-code: "https://github.com/your-username/music-lyrics-thematic-analysis"
+repository-code: "https://github.com/gnana-midde/music-lyrics-thematic-analysis"
 license: "MIT"
 abstract: "Portfolio repository for cross-era song lyrics analysis using Genius data, local LLM classification, caching, aggregation, and visualization."
 keywords:
